@@ -1,5 +1,5 @@
 ## Webserver URL
-https://34.130.208.221/
+https://3.18.98.134/
 
 ## Technical Documentation
 - [Data Structures](Data-Structures)
